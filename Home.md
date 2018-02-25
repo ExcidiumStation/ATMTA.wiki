@@ -1,14 +1,11 @@
 # Welcome to the Excidium-Station dev-Wiki!
-<img src="http://www.excidium.xyz/logos/vk.png" width="200" height="200" />
-<img src="http://www.excidium.xyz/logos/vk.png" width="200" height="200" />
-<img src="http://www.excidium.xyz/logos/vk.png" width="200" height="200" />
-<img src="http://www.excidium.xyz/logos/vk.png" width="200" height="200" />
+
+
+
 В папках справа описаны:
 1. Советы и заметки начинающим 
 2. Правила работы с нашим репозиторием.
 3. Общие правила работы с GitHub.
 4. Нюансы редактирования нашего не очевидного контента.
-
-
 
 
