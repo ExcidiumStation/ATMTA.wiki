@@ -1,9 +1,19 @@
 # Welcome to the Excidium-Station dev-Wiki!
-
+<a href="http://tauceti.ru/">
 <img src="http://www.excidium.xyz/logos/tau2.png" width="150" height="150" />
+</a>
+<a href="https://excidium.xyz/">
 <img src="http://www.excidium.xyz/logos/excidium2.png" width="150" height="150" />
+</a>
+<a href="https://discord.gg/Rc6wfcn">
 <img src="http://www.excidium.xyz/logos/discord2.png" width="150" height="150" />
+</a>
+<a href="https://www.patreon.com/ss3d">
 <img src="http://www.excidium.xyz/logos/ss3d2.png" width="150" height="150" />
+</a>
+<a href="https://vk.com/spessmen">
+<img src="http://www.excidium.xyz/logos/vk2.png" width="150" height="150" />
+
 
 
 
@@ -12,5 +22,4 @@
 2. Правила работы с нашим репозиторием.
 3. Общие правила работы с GitHub.
 4. Нюансы редактирования нашего не очевидного контента.
-
 
