@@ -1,4 +1,3 @@
-# Welcome to the Excidium-Station dev-Wiki!
 <a href="http://tauceti.ru/">
 <img src="http://www.excidium.xyz/logos/tau2.png" width="130" height="130" />
 </a>
@@ -14,6 +13,10 @@
 <a href="https://vk.com/spessmen">
 <img src="http://www.excidium.xyz/logos/vk2.png" width="130" height="130" />
 </a>
+
+
+# Welcome to the Excidium-Station dev-Wiki!
+
 
 
 
